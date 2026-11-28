@@ -1,12 +1,11 @@
 <!DOCTYPE html>
-    <html>
-       <head>
-		     <meta charset=(UTF-8)>
-      <titre>mon document </titre>
-           </head>
-             <body>
-<h1>mon premier projet </h1>
-
-
-              </body>
-   </html>
+  <html>
+    <head>
+      <meta charset=^UTF-8^>
+        <titre>mon premier projet</titre>
+    <head>
+      <body>
+<h1>je suis en ida premiere annee</h1>
+<p>ceci edt mon premier projet etant etudiant au loko</p>
+       </body>
+  </html>
