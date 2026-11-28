@@ -1,7 +1,7 @@
 <!DOCTYPE html>
     <html>
        <head>
-		     <meta charte=(UTF-8)>
+		     <meta charset=(UTF-8)>
       <titre>mon document </titre>
            </head>
              <body>
@@ -9,4 +9,4 @@
 
 
               </body>
-   </hrml>
+   </html>
